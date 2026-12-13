@@ -46,6 +46,14 @@ This is the part that matters. The tool is mechanical, and mechanical checks are
 
 A scanner that does not tell you how it can be wrong will get somebody's working code deleted.
 
+## What it finds in real code
+
+I ran it over eight widely used libraries — 922 files, 208,000 lines — and wrote up what the numbers
+do and do not mean: **[CENSUS.md](CENSUS.md)**. Short version: 724 candidate findings, and almost none of
+them are defects. The write-up names specific ones (click's `safecall`, black's test suite,
+`get_completion_args` duplicated across three shell-completion classes) and explains why a person still
+has to check each one.
+
 ## Usage
 
 ```console
